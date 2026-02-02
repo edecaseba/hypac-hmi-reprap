@@ -58,4 +58,4 @@ El firmware utiliza un modelo de tareas de FreeRTOS para separar la lógica de U
     ```bash
     idf.py -p /dev/ttyUSB0 flash monitor
     ```
-    (Reemplaza `/dev/ttyUSB0` con tu puerto serie).
+    (Reemplaza `/dev/ttyUSB0` con tu puerto serie).# hypac-hmi-reprap
